@@ -1,0 +1,13 @@
+class employee:
+    salary=234
+    increment=20
+    @property
+    def salayafterincrement(self):
+        return(self.salary+self.salary(*increment/100))
+    @salayafterincrement.setter
+    def salaryafterincrement(self,salary):
+        self.increment=((salary/self.salary)-1)*100
+e=employee()
+e.salaryafterincrement=280.8
+print(e.increment)
+

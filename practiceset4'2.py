@@ -1,0 +1,12 @@
+marks=[]
+s1=int(input("mark of student1 :"))
+marks.append(s1)
+s2=int(input("mark of student 2  :"))
+marks.append(s2)
+s3=int(input("mark of student 3  :"))
+marks.append(s3)
+s4=int(input("mark of student 4  :"))
+marks.append(s4)
+marks.sort()
+print(marks)
+print(sum(marks))
